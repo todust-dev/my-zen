@@ -1,0 +1,61 @@
+findbar {
+    position: fixed; inset: 6vh 0px auto 0px; margin:auto;
+    width: 360px; height: 40px;
+    backdrop-filter: blur(9px) !important;
+    border-radius: 5px !important;
+    background-color: color-mix(in srgb, var(--zen-main-browser-background-toolbar) 80%, transparent) !important;
+    box-shadow: #000 2px 3px 12px;
+
+    .findbar-container {
+	margin: 0px !important; padding: 0px !important;
+        hbox[anonid="findbar-textbox-wrapper"] {
+            border-inline-end: 1px solid #888;
+            
+            .findbar-textbox {
+                width: 236px !important; padding-right: 106px;
+            }
+            .findbar-find-previous {
+                padding: 3px !important;
+                margin-inline: 4px 0px !important;
+            }
+            .findbar-find-next {
+                padding: 3px !important;
+                margin-inline: 0px 4px !important;
+            }
+        }
+	
+	.tabbable {
+	  .checkbox-check { position: absolute !important; appearance: none !important; border-radius: 3px; }
+	  .checkbox-label { display: none; }
+	}
+
+        .findbar-case-sensitive .checkbox-check {
+                right: 110px;
+                background-image: url(icons/case-sensitive.svg);
+                &:hover, &[checked] { background-color: color-mix(in srgb, #888 32%, transparent); }
+        }
+        .findbar-entire-word .checkbox-check {
+                right: 90px;
+                background-image: url(icons/entire-word.svg);
+                &:hover, &[checked] { background-color: color-mix(in srgb, #888 32%, transparent); }
+        }
+        .findbar-highlight {
+	    order: -1; margin: 0px !important;
+            .checkbox-check {
+		position: unset !important;
+                mask-image: url(icons/search.svg); background-color: #888;
+                &:hover, &[checked] { background-color: light-dark(#000,#fff); }
+		width: 18px !important; height: 18px !important;
+		margin-inline: 8px 6px;
+            }
+        }
+    }
+    .findbar-closebutton {
+        padding: 3px !important;
+        margin-inline: 5px !important;
+    }
+    .found-matches {
+        position: absolute;
+	right: 130px;
+    }
+}

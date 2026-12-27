@@ -1,0 +1,14 @@
+{
+  "id": "find_81",
+  "name": "Found You",
+  "homepage": "https://github.com/todust-dev/my-zen/findbar",
+  "style": {
+    "chrome": "style.css"
+  },
+  "scripts": {
+    "findbar/script.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "fork": ["zen"]
+}
